@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feliz aniversário</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin-top: 50px;
+      }
+      #palavra {
+        font-size: 28px;
+        letter-spacing: 10px;
+        margin: 20px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Adivinhe a Palavra</h1>
+    <div id="palavra">_ _ _ _ _</div>
+    <p>Tentativas restantes: <span id="tentativas">6</span></p>
+    <input
+      type="text"
+      id="letraInput"
+      maxlength="1"
+      placeholder="Digite uma letra"
+    />
+    <button onclick="tentarLetra()">Chutar</button>
+
+    <script src="javascript.js"></script>
+  </body>
+</html>

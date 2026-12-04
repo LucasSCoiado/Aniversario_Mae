@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feliz aniversário</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Adivinhe as Palavras</h1>
+    <div class="principal">
+      <div class="caixas">
+        <div>
+          <h4>Como os filhos chamam a mãe?</h4>
+          <span id="palavra0"></span>
+        </div>
+        <p>Tentativas restantes: <span id="tentativas0">6</span></p>
+        <input
+          type="text"
+          id="letraInput0"
+          maxlength="1"
+          placeholder="Digite uma letra"
+        />
+        <button id="tentarButton0" onclick="tentarPalavraA()">Chutar</button>
+        <div id="texto"></div>
+      </div>
+
+      <div class="caixas">
+        <div>
+          <h4>O que sentimos?</h4>
+          <span id="palavra1"></span>
+        </div>
+        <p>Tentativas restantes: <span id="tentativas1">6</span></p>
+        <input
+          type="text"
+          id="letraInput1"
+          maxlength="1"
+          placeholder="Digite uma letra"
+        />
+        <button id="tentarButton1" onclick="tentarPalavraB()">Chutar</button>
+        <div id="texto"></div>
+      </div>
+
+      <div class="caixas">
+        <div>
+          <h4>A quem estamos nos referindo?</h4>
+          <span id="palavra2"></span>
+        </div>
+        <p>Tentativas restantes: <span id="tentativas2">6</span></p>
+        <input
+          type="text"
+          id="letraInput2"
+          maxlength="1"
+          placeholder="Digite uma letra"
+        />
+        <button id="tentarButton2" onclick="tentarPalavraC()">Chutar</button>
+        <div id="texto"></div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
